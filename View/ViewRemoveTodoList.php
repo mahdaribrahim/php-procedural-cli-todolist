@@ -7,7 +7,7 @@ function viewRemoveTodoList(): void
 
     if ($key == "x") {
         return;
-    } else if ($key == trim("")) {
+    } else if ($key == "") {
         echo "NOMOR TODO TIDAK BOLEH KOSONG" . PHP_EOL;
     } else if (!ctype_digit($key)) {
         echo "INPUT HARUS BERUPA ANGKA BULAT" . PHP_EOL;

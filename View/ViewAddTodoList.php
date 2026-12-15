@@ -7,7 +7,7 @@ function viewAddTodoList(): void
 
     if ($value == "x") {
         return;
-    } else if ($value == trim("")) {
+    } else if ($value == "") {
         echo "TODO TIDAK BOLEH KOSONG" . PHP_EOL;
     } else {
         addTodoList($value);
