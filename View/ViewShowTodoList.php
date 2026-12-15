@@ -7,19 +7,19 @@ function viewShowTodoList()
         showTodoList();
 
         echo "MENU: " . PHP_EOL;
-        echo "1. TAMBAH TODO" . PHP_EOL;
-        echo "2. HAPUS TODO" . PHP_EOL;
+        echo "a. TAMBAH TODO" . PHP_EOL;
+        echo "b. HAPUS TODO" . PHP_EOL;
         echo "x. KELUAR" . PHP_EOL;
 
         $option = input("PILIH");
 
-        if ($option == "1") {
-            // viewAddTodoList();
-        } else if ($option == "2") {
-            // viewRemoveTodoList();
+        if ($option == "a") {
+            viewAddTodoList();
+        } else if ($option == "b") {
+            viewRemoveTodoList();
         } else if ($option == "x") {
             break;
-        } else if ($option == trim("")) {
+        } else if ($option == "") {
             echo "PILIHAN TIDAK BOLEH KOSONG" . PHP_EOL;
         } else {
             echo "PILIHAN TIDAK VALID" . PHP_EOL;
